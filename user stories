@@ -1,0 +1,40 @@
+# User Stories – AI-Based Plant Disease Prediction System
+
+## US-01: Farmer Registration
+As a farmer, I want to create an account, so that I can use the plant disease prediction system.
+
+## US-02: Farmer Login
+As a farmer, I want to log in securely, so that my personal information remains protected.
+
+## US-03: Upload Plant Image
+As a farmer, I want to upload a plant leaf image, so that the system can analyze the image.
+
+## US-04: Predict Plant Disease
+As a farmer, I want the AI system to identify plant diseases, so that I can know which disease affects my plant.
+
+## US-05: View Prediction Results
+As a farmer, I want to view disease prediction results, so that I can understand the condition of my plant.
+
+## US-06: Get Treatment Suggestions
+As a farmer, I want to get disease prevention and treatment suggestions, so that I can protect my plants.
+
+## US-07: Manage Users
+As an administrator, I want to manage farmer accounts, so that the system works properly.
+
+## US-08: Manage Disease Information
+As an administrator, I want to add and update plant disease information, so that farmers receive accurate information.
+
+## US-09: Verify Disease Information
+As an agricultural expert, I want to verify disease information and treatment suggestions, so that farmers receive reliable guidance.
+
+## US-10: View Prediction Reports
+As an agricultural expert, I want to view plant disease prediction reports, so that I can monitor disease patterns.
+
+## US-11: Train AI Model
+As a system developer, I want to train and test the AI model, so that it can predict plant diseases accurately.
+
+## US-12: Maintain System
+As a system developer, I want to maintain and update the system, so that it works efficiently.
+
+## Conclusion
+These user stories describe the requirements of farmers, administrators, agricultural experts, and developers. The AI-Based Plant Disease Prediction System helps farmers identify plant diseases and get useful treatment suggestions.
